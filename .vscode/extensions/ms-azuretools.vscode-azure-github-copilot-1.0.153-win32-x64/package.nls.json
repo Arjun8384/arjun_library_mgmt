@@ -1,0 +1,124 @@
+{
+    "extension.description": "GitHub Copilot for Azure is the @azure extension. It's designed to help streamline the process of developing for Azure. You can ask @azure questions about Azure services or get help with tasks related to Azure and developing for Azure, all from within Visual Studio Code.",
+    "extension.license": "SEE LICENSE IN LICENSE.md",
+    "chatParticipants.azure.fullName": "Azure",
+    "chatParticipants.azure.commands.learn.description": "Learn about Azure",
+    "chatParticipants.azure.commands.resources.description": "Get information about your Azure resources",
+    "chatParticipants.azure.commands.diagnose.description": "Diagnose problems with your Azure applications",
+    "chatParticipants.azure.commands.cost.description": "Query incurred costs of your Azure resources",
+    "chatParticipants.azure.commands.feedback.description": "Provide feedback or report an issue",
+    "chatParticipants.azure.commands.help.description": "Get help with the GitHub Copilot for Azure extension",
+    "chatParticipants.azure.commands.changeTenant.description": "Pick what tenant @azure should use",
+    "chatParticipants.azure.commands.exp.description": "Learn about Online Experimentation",
+    "commands.addCustomMode": "Add Custom Chat Mode",
+    "commands.addCustomPrompt": "Add Custom Chat Prompt",
+    "commands.askAzure": {
+        "message": "Ask @azure",
+        "comment": [
+            "{Locked='@azure'}",
+            "Do not translate '@azure'; it is syntax for addressing the Azure agent."
+        ]
+    },
+    "commands.showOutputChannel": {
+        "message": "Show output channel"
+    },
+    "commands.openBugReport": {
+        "message": "Report an issue"
+    },
+    "commands.openFeatureRequest": {
+        "message": "Make a feature request"
+    },
+    "commands.writeAzureRules": {
+        "message": "Write Azure-related Copilot instructions"
+    },
+    "commands.clearAzureRules": {
+        "message": "Clear Azure-related Copilot instructions"
+    },
+    "configuration.argTenant.title": {
+        "message": "@azure Current Directory",
+        "comment": [
+            "{Locked='@azure'}",
+            "Do not translate '@azure'; it is syntax for addressing the Azure agent."
+        ]
+    },
+    "configuration.argTenant.description": {
+        "message": "The ID of the directory (tenant) @azure should use when querying Azure Resource Graph, or looking for/working with resources. If the value is empty or an invalid ID, then one of your home directories will be used.",
+        "comment": [
+            "{Locked='@azure'}",
+            "Do not translate '@azure'; it is syntax for addressing the Azure agent."
+        ]
+    },
+    "configuration.msLearnQueryType.title": {
+        "message": "@azure MS Learn Query Type",
+        "comment": [
+            "{Locked='@azure'}",
+            "Do not translate '@azure'; it is syntax for addressing the Azure agent."
+        ]
+    },
+    "configuration.msLearnQueryType.description": "The type of query to use when searching for MS Learn documentation.",
+    "configuration.deployModel.title": {
+        "message": "@azure Deploy OpenAI Model",
+        "comment": [
+            "{Locked='@azure'}",
+            "Do not translate '@azure'; it is syntax for addressing the Azure agent."
+        ]
+    },
+    "configuration.deployModel.description": "Enable deploying LLMs and other models to Azure OpenAI resources. Requires an Azure subscription ID, OpenAI resource name, specific model you intend to deploy and optionally model name you intend to deploy.",
+    "configuration.enableAutoSetAzureRules.title": {
+        "message": "@azure Auto set Azure rules",
+        "comment": [
+            "{Locked='@azure'}",
+            "Do not translate '@azure'; it is syntax for addressing the Azure agent."
+        ]
+    },
+    "configuration.enableAutoSetAzureRules.description": "Enable automatically setting the Azure related rules to the GitHub Copilot instructions for better LLM tool results.",
+    "configuration.enableCustomModeRecommendations.title": {
+        "message": "@azure Enable custom chat mode recommendations",
+        "comment": [
+            "{Locked='@azure'}",
+            "Do not translate '@azure'; it is syntax for addressing the Azure agent."
+        ]
+    },
+    "configuration.enableCustomModeRecommendations.description": "Recommend custom chat modes based on topic and codebase analysis.",
+    "configuration.enableAzureVerifiedModuleSearch.title": {
+        "message": "@azure Enable Azure Verified Module search",
+        "comment": [
+            "{Locked='@azure'}",
+            "Do not translate '@azure'; it is syntax for addressing the Azure agent."
+        ]
+    },
+    "configuration.enableAzureVerifiedModuleSearch.description": "Enable searching for Azure Verified Modules when generating Bicep templates. When enabled, @azure will search for and suggest Azure Verified Modules that match your resource type.",
+    "languageModelTools.azure_development-recommend_custom_modes.displayName": "@azure recommend custom modes",
+    "languageModelTools.azure_development-get_code_gen_best_practices.displayName": "@azure get code gen best practices",
+    "languageModelTools.azure_resources-query_azure_resource_graph.displayName": "@azure query azure resource graph",
+    "languageModelTools.azure_auth-get_auth_context.displayName": "@azure get auth context",
+    "languageModelTools.azure_auth-set_auth_context.displayName": "@azure set auth context",
+    "languageModelTools.azure_ai-get_regions_for_model.displayName": "@azure get regions for language model",
+    "languageModelTools.azure_ai-get_models_for_region.displayName": "@azure get language models for region",
+    "languageModelTools.azure_ai-get_language_model_deployments.displayName": "@azure get language model deployments",
+    "languageModelTools.azure_ai-get_language_model_usage.displayName": "@azure get language model usage",
+    "languageModelTools.azure_bicep_schemas-get_bicep_resource_schema.displayName": "@azure get schema for Bicep",
+    "languageModelTools.azure_recommend_service_config.displayName": "@azure recommend service config",
+    "languageModelTools.azure_check_predeploy.displayName": "@azure check pre-deploy",
+    "languageModelTools.azure_dotnet_templates-get_tags.displayName": "@azure get dotnet template tags",
+    "languageModelTools.azure_dotnet_templates-get_templates_for_tag.displayName": "@azure get dotnet templates for tag",
+    "languageModelTools.azure_config_deploymentpipeline.displayName": "@azure config deployment pipeline",
+    "languageModelTools.azure_check_region.displayName": "@azure check region availability",
+    "languageModelTools.azure_check_quota.displayName": "@azure check quota availability",
+    "languageModelTools.azure_azd-up_deploy.displayName": "@azure AZD Up (Deploy)",
+    "languageModelTools.azure_get_azd_app_logs.displayName": "@azure check app status for azd deployment",
+    "walkthrough.atAzureStart.title": "Get Started with GitHub Copilot for Azure",
+    "walkthrough.atAzureStart.description": "Get help with Azure tasks, DevOps workflows, resource management, and development.",
+    "walkthrough.atAzureStart.signInToAzure.title": "Sign in with your Microsoft account",
+    "walkthrough.atAzureStart.signInToAzure.description": "To use GitHub Copilot for Azure, you first need to sign in.\n\n[Sign in](command:@azure.signInToAzure)\n\nTip: New to Microsoft Azure? You might qualify for a $200 credit to use on Azure services when you sign up for a free account. [Sign up](command:@azure.signUpForAzure)",
+    "walkthrough.atAzureStart.goToGitHubCopilotForAzure.title": "Use GitHub Copilot for Azure in Agent mode",
+    "walkthrough.atAzureStart.goToGitHubCopilotForAzure.description": "GitHub Copilot for Azure in Agent mode supports resource and service management, including task completion, deployment, and diagnostics, directly in your development environment.\n\n[Go to GitHub Copilot](command:workbench.action.chat.open?%5B%7B%22mode%22:%22agent%22%7D%5D)",
+    "walkthrough.atAzureStart.takeActions.title": "Get info and suggested actions",
+    "walkthrough.atAzureStart.takeActions.description": "GitHub Copilot for Azure provides tools to GitHub Copilot to answer queries and take action in your workspace, with your approval. These are suggested prompts you can try.",
+    "walkthrough.atAzureStart.manageTools.title": "Manage available tools",
+    "walkthrough.atAzureStart.manageTools.description": "GitHub Copilot for Azure has a diverse collection of Azure-specific tools. To add or remove any, configure the available tool list or mention the tools directly in your prompt.",
+    "walkthrough.atAzureStart.manageScope.title": "Set response scope",
+    "walkthrough.atAzureStart.manageScope.description": "Responses are scoped to your Azure account's default tenant and its linked subscriptions. To access different data or resources, select subscriptions or change the tenant.\n\n[Select subscriptions](command:azureResourceGroups.selectSubscriptions)\n\nTip: learn how to [change your default tenant](https://learn.microsoft.com/en-us/azure/developer/github-copilot-azure/get-started#optional-set-your-default-tenant)",
+    "walkthrough.atAzureStart.provideFeedback.title": "Provide feedback and get more info",
+    "walkthrough.atAzureStart.provideFeedback.description": "Tell us what you like (and don't like) about GitHub Copilot for Azure. [Take the survey](https://aka.ms/azure-copilot-extension-survey)\n\n[Remind me in 1 week](command:@azure.setOneWeekUserSurveyReminder)\n\nLearn more about [GitHub Copilot for Azure](https://learn.microsoft.com/en-us/azure/developer/github-copilot-azure/), and share feature ideas, ask questions, or report issues on [GitHub](https://github.com/microsoft/GitHub-Copilot-for-Azure/issues)."
+}

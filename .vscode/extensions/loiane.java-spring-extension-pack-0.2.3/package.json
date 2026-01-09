@@ -1,0 +1,37 @@
+{
+	"name": "java-spring-extension-pack",
+	"displayName": "Extension Pack for Java + Spring",
+	"description": "Some of the most popular and useful Java and Spring extensions",
+	"version": "0.2.3",
+	"publisher": "loiane",
+	"icon": "springjava.png",
+	"license": "SEE LICENSE IN LICENSE.md",
+	"repository": "https://github.com/loiane/java-spring-extension-pack",
+	"engines": {
+		"vscode": "^1.32.0"
+	},
+	"categories": [
+		"Extension Packs"
+	],
+	"keywords": [
+		"Java",
+		"Spring",
+		"Maven",
+		"JUnit",
+		"Spring-Boot"
+	],
+	"extensionPack": [
+		"vscjava.vscode-java-pack",
+		"Pivotal.vscode-boot-dev-pack",
+		"SonarSource.sonarlint-vscode",
+		"shengchen.vscode-checkstyle",
+		"ms-azuretools.vscode-docker",
+		"ryanluker.vscode-coverage-gutters",
+		"humao.rest-client"
+	],
+	"__metadata": {
+		"installedTimestamp": 1753079128217,
+		"targetPlatform": "undefined",
+		"size": 33194
+	}
+}
